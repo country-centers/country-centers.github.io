@@ -1,0 +1,9 @@
+# Country Centers
+
+Geographic center coordinates for 196 sovereign countries.
+Method: Area-Weighted Centroid (AWC) on WGS84 ellipsoid, GADM 4.1 data.
+Türkiye center: 39.245472°N, 35.487361°E (verified)
+
+Dataset: https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.json
+GitHub: https://github.com/country-centers
+Main project: https://middleofcountries.github.io
